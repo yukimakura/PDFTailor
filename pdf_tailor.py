@@ -13,12 +13,12 @@ PREVIEW_HEIGHT = 594
 BG_COLOR = "#F0F0F0"
 SELECTED_COLOR = "#0078D7"
 
-class PdfEditorApp:
+class PdfTailorApp:
     """PDFページ編集GUIアプリケーション"""
 
     def __init__(self, root):
         self.root = root
-        self.root.title("PDFページエディタ")
+        self.root.title("PDFTailor")
         self.root.geometry("800x650")
         self.root.configure(bg=BG_COLOR)
 
@@ -313,5 +313,5 @@ class PdfEditorApp:
 
 if __name__ == "__main__":
     root = tk.Tk()
-    app = PdfEditorApp(root)
+    app = PdfTailorApp(root)
     root.mainloop()
