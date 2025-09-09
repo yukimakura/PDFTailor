@@ -30,8 +30,8 @@
 
 1.  **リポジトリをクローンします:**
     ```bash
-    git clone https://github.com/your-username/pdf-tailor-py.git
-    cd pdf-tailor-py
+    git clone https://github.com/yukimakura/PDFTailor.git
+    cd PDFTailor
     ```
 
 2.  **依存関係をインストールします:**
@@ -44,7 +44,7 @@
 
 3.  **アプリケーションを実行します:**
     ```bash
-    python pdf_editor.py
+    python pdf_tailor.py
     ```
 
 ## 🛠️ 使用ライブラリ
